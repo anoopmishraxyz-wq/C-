@@ -1,0 +1,26 @@
+
+# Compiled C++ executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Build output directories
+output/
+build/
+bin/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# Debug files
+*.pdb
+*.ilk
+*.dll
+*.lib
+
+# OS files
+.DS_Store
+Thumbs.db
