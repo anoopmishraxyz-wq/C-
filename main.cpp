@@ -1,11 +1,8 @@
 #include<iostream>
 using namespace std;
 
-int main(){
-   int age;
-   cout << "enter your age" << endl;
-   cin >> age;
-
-   cout << "your age is " << age << endl;
+int main() {
+   cout << "namaste duniya\n" ;    // "\n" and "endl" both works same
+   cout << "namaste duniya";
    return 0;
 }
